@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Arka plan dairesi -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M54,54m-54,0a54,54 0,1 1,108 0a54,54 0,1 1,-108 0" />
+
+    <!-- Bina / inşaat ikonu -->
+    <!-- Ana bina gövdesi -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,75 L25,42 L54,30 L83,42 L83,75 Z" />
+
+    <!-- Çatı -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M20,45 L54,28 L88,45 L83,42 L54,30 L25,42 Z" />
+
+    <!-- Sol pencere -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M32,52 L32,62 L42,62 L42,52 Z" />
+
+    <!-- Sağ pencere -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M66,52 L66,62 L76,62 L76,52 Z" />
+
+    <!-- Kapı -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M46,63 L46,75 L62,75 L62,63 Q54,58 46,63 Z" />
+
+    <!-- Vinç kolu -->
+    <path
+        android:fillColor="#FFB74D"
+        android:strokeColor="#FFB74D"
+        android:strokeWidth="2"
+        android:pathData="M70,30 L70,20 L88,20 L88,22 L72,22 L72,30 Z" />
+
+    <!-- Vinç ipi -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M88,22 L88,35" />
+
+    <!-- Vinç yükü -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M84,35 L92,35 L92,42 L84,42 Z" />
+
+</vector>

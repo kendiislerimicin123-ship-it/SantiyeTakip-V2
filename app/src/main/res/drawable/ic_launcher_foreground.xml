@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Bina gövdesi -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,80 L22,45 L54,30 L86,45 L86,80 Z" />
+
+    <!-- Çatı -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M16,48 L54,27 L92,48 L86,45 L54,30 L22,45 Z" />
+
+    <!-- Sol pencere -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M30,55 L30,67 L42,67 L42,55 Z" />
+
+    <!-- Sağ pencere -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M66,55 L66,67 L78,67 L78,55 Z" />
+
+    <!-- Kapı -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M46,67 L46,80 L62,80 L62,67 Q54,62 46,67 Z" />
+
+    <!-- Vinç -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M72,44 L72,28 L90,28 L90,31 L75,31 L75,44 Z" />
+
+    <path
+        android:strokeColor="#FFB74D"
+        android:strokeWidth="2"
+        android:pathData="M90,31 L90,44" />
+
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M86,44 L94,44 L94,52 L86,52 Z" />
+
+</vector>

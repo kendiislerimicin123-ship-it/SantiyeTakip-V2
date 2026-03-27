@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-files-path name="external_files" path="." />
+    <external-files-path name="yedekler" path="yedekler/" />
+    <external-files-path name="irsaliye" path="irsaliye_fotograflari/" />
+    <external-files-path name="santiye_galeri" path="santiye_galeri/" />
+</paths>

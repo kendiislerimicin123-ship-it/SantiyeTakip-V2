@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SantiyeTakip" parent="Theme.MaterialComponents.DayNight.NoActionBar" />
+
+    <style name="Theme.SantiyeTakip.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#E65100</item>
+        <item name="windowSplashScreenAnimationDuration">500</item>
+        <item name="postSplashScreenTheme">@style/Theme.SantiyeTakip</item>
+    </style>
+</resources>
